@@ -2,19 +2,39 @@
 
 A Pi coding-agent extension that rewrites your next instruction using the current session context, then puts the result back into the editor.
 
-## Usage
+## Install
 
-Load it for one run:
+Install from npm:
+
+```bash
+pi install npm:pi-prompt-optimizer
+```
+
+Or install from GitHub:
+
+```bash
+pi install git:github.com/HoloNova/pi-prompt-optimizer
+```
+
+Try it for one run without installing:
+
+```bash
+pi -e npm:pi-prompt-optimizer
+```
+
+For local development, load this checkout directly:
 
 ```bash
 pi -e .
 ```
 
-Or install it as a local package:
+or install it from the local directory:
 
 ```bash
 pi install ./
 ```
+
+## Usage
 
 ### Optimize a draft
 
