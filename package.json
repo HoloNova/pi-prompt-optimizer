@@ -10,7 +10,7 @@
   "homepage": "https://github.com/HoloNova/pi-prompt-optimizer#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/HoloNova/pi-prompt-optimizer.git"
+    "url": "git+https://github.com/HoloNova/pi-prompt-optimizer.git"
   },
   "license": "MIT",
   "type": "module",
